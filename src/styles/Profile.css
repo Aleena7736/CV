@@ -1,0 +1,17 @@
+@import "tailwindcss";
+body{
+    background-color: rgb(249, 247, 247);
+}
+.profile-card{
+    border: 1px solid black;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+    margin: 10px;
+    background-color: aqua;
+}
+
+.name-text{
+    color: rgb(17, 18, 18);
+    font-size: 1.5rem;
+}

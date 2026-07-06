@@ -1,0 +1,13 @@
+.msg-box {
+    background-color: aqua;      /* Sets the background color */
+    border: 1px solid black;     /* Adds a 1px solid black border */
+    padding: 20px;               /* Adds space inside the box */
+    border-radius: 20px;         /* Rounds the corners */
+    text-align: center;          /* Centers the text horizontally */
+    margin: 10px;                /* Adds space outside the box */
+}
+
+h1 {
+    color: rgb(16, 16, 16);      
+    text-align: center;          
+}
